@@ -1,0 +1,28 @@
+body {
+  background-color: #f4f7fb;
+}
+
+.container {
+  max-width: 850px;
+}
+
+.button-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.button-grid .btn {
+  min-width: 110px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.button-grid .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgb(0 0 0 / 15%);
+}
+
+#message {
+  min-height: 1.5em;
+  font-weight: 600;
+}
